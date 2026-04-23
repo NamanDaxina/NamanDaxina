@@ -1,42 +1,75 @@
-# Hi there, I'm Naman Daxina! 👋
+<div align="center">
 
-> **"I learn by doing, breaking, and rebuilding better."**
+# 🛠️ Naman Daxina
+### Innovator | Robotics Enthusiast | IT Explorer
 
-I am a passionate IT learner and school student with 3 years of hands-on experience in technology and robotics. I view technology as a superpower and thrive on turning complex problems into practical, working solutions.
-
----
-
-### 🚀 About Me
-- 🎓 **Current Focus:** Enrolled in the **Zero 2 Maker (Z2M)** course, mastering technical prototyping and leadership.
-- 🤖 **Expertise:** Robotics, circuit design, and AI concepts.
-- 🏆 **Achievements:** District and State-level IT Quiz recognition.
-- 💡 **Methodology:** Using frameworks like SCAMPER to ideate and build with purpose.
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Building+the+world+by+breaking+it;Zero+2+Maker+Scholar;Circuit+Designer+%26+Coder)](https://git.io/typing-svg)
 
 ---
 
-### 🛠 My Tech Stack
+| 🤖 Robotics | 💻 Web Dev | 🧠 AI Concepts | 🔧 Prototyping |
+| :---: | :---: | :---: | :---: |
 
-**Languages & Web**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+</div>
 
-**Robotics & Hardware**
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Sensors](https://img.shields.io/badge/-Sensors%20%26%20IoT-4CAF50?style=for-the-badge)
+## 📖 About Me
+I am a school student with an unquenchable drive to understand the world by building it. With **3 years of hands-on experience** in technology and robotics, I specialize in the intersection of hardware and software. 
 
-**Concepts**
-![AI](https://img.shields.io/badge/-AI%20Concepts-blueviolet?style=for-the-badge)
-![Problem Solving](https://img.shields.io/badge/-Problem%20Solving-orange?style=for-the-badge)
+- 🚀 **Currently:** Strengthening technical and leadership skills through the **Z2M (Zero 2 Maker)** program.
+- 🎯 **Philosophy:** Ideate with **SCAMPER**, prototype with purpose, and present with clarity.
+- 🏆 **Recognition:** District & State-level IT Quizzer (I don't memorize; I love the subject).
 
 ---
 
-### 📊 GitHub Stats
-![Naman's GitHub stats](https://github-readme-stats.vercel.app/api?username=NamanDaxina&show_icons=true&theme=radical)
+## 🛠️ Tech Stack & Tools
+
+<table align="center">
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML5" />
+      <br />HTML5
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=arduino" width="40" height="40" alt="Arduino" />
+      <br />Arduino
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++" />
+      <br />C++
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=figma" width="40" height="40" alt="Figma" />
+      <br />Figma
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
+      <br />Git
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🤝 Connect with me
-- **LinkedIn:** [Your Profile Link Here]
-- **Portfolio:** [Your Website Link Here]
+## 📊 Growth & Activity
+<p align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=NamanDaxina&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NamanDaxina&layout=compact&langs_count=7&theme=tokyonight" />
+</p>
 
-*"Building the world, one circuit at a time."*
+---
+
+## 🏗️ Featured Project: The Robotics Lab
+> **"Every project is a step toward becoming a confident innovator."**
+> I am currently documenting my work with sensors, actuators, and AI-integrated logic. Check out my repositories below to see my progress from Zero to Maker.
+
+<div align="center">
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/your-profile">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</div>
+
+<br />
+<p align="center"> ⚡ Fun Fact: I believe Technology is a superpower best used for problem-solving. </p>
